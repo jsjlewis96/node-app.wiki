@@ -3,3 +3,5 @@ Google maps embed api AIzaSyAq6FVCLrbnN8kTVbMN-2PUshVhs1Hh2H4
 GOogle maps direction api AIzaSyBWRgKS511kny3OdH2_aP890vvF3vLgdNc
 
 Google maps geocoding API AIzaSyAP62qftQ2_Q8FSCgrm5BMyN_1CQNM3VrE
+
+Google maps javaswcript api AIzaSyDUshCrF9KqX52BRkjbKrVw5KLXxOZCYVs
